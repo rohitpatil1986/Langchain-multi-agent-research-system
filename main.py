@@ -1,8 +1,5 @@
-from src.tools.tools import web_search, scrap_url
-from rich import print
+from src.pipeline.pipeline import run_research_pipeline
 
-#result = web_search("Latest advancements in AI research")
+topic = "The impact on AI on job market in the year 2026"
 
-result = scrap_url.invoke("https://today.ucsd.edu/story/nine-breakthroughs-made-possible-by-ai")
-
-print(result)
+state = run_research_pipeline(topic)
